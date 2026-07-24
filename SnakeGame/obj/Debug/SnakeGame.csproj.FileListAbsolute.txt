@@ -1,0 +1,7 @@
+D:\DotnetSource\SnakeGame\SnakeGame\bin\Debug\SnakeGame.exe.config
+D:\DotnetSource\SnakeGame\SnakeGame\bin\Debug\SnakeGame.exe
+D:\DotnetSource\SnakeGame\SnakeGame\bin\Debug\SnakeGame.pdb
+D:\DotnetSource\SnakeGame\SnakeGame\obj\Debug\SnakeGame.csproj.AssemblyReference.cache
+D:\DotnetSource\SnakeGame\SnakeGame\obj\Debug\SnakeGame.csproj.CoreCompileInputs.cache
+D:\DotnetSource\SnakeGame\SnakeGame\obj\Debug\SnakeGame.exe
+D:\DotnetSource\SnakeGame\SnakeGame\obj\Debug\SnakeGame.pdb
